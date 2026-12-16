@@ -1,0 +1,6 @@
+{
+  "FullName": "TrackWildDino",
+  "Description": "/twd <species> [level] draws a floating name/level tag above matching wild dinos map-wide (up to 10), falling back to the closest-level match if no exact level exists. Locked to one search at a time - /stop clears the lock so /twd can be run again.",
+  "Version": 1.0,
+  "MinApiVersion": 3.56
+}

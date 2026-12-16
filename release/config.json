@@ -1,0 +1,9 @@
+{
+  "TrackWildDino": {
+    "Command": "/twd",
+    "StopCommand": "/stop",
+    "MaxResults": 10,
+    "RefreshSeconds": 5.0,
+    "MaxWildLevels": [150, 180, 190]
+  }
+}
